@@ -77,7 +77,10 @@ minikube delete
 ---
 
 ## 📸 Screenshots
+***Web Browser Output***
 ![Web Browser Output](screenshots/browser_output.png)
+
+***Pods & Services***
 ![Pods & Services](screenshots/pods-&-svc.png)
 
 
